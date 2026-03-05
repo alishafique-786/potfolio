@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ali Charolia | Data Science Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Library for scroll animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="glow-bg glow-1"></div>
+    <div class="glow-bg glow-2"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Ali<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+                <p class="greeting">Welcome to my portfolio</p>
+                <h1 class="hero-title">Hi, I'm <span class="text-primary">Ali Charolia</span></h1>
+                <h2 class="hero-subtitle">Data Science Student | AI Enthusiast | Future Data Scientist</h2>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects <i class="fas fa-arrow-right"></i></a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/alicharolia7869" target="_blank" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/alicharolia78690" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="hero-visual" data-aos="fade-left" data-aos-duration="1200">
+                <div class="code-card glass-card">
+                    <div class="code-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <pre><code><span class="keyword">import</span> pandas <span class="keyword">as</span> pd
+<span class="keyword">import</span> tensorflow <span class="keyword">as</span> tf
+
+<span class="comment"># Define Future Data Scientist</span>
+<span class="keyword">class</span> <span class="class-name">Developer</span>:
+    <span class="keyword">def</span> <span class="function">__init__</span>(self):
+        self.name = <span class="string">"Ali Charolia"</span>
+        self.focus = [<span class="string">"AI"</span>, <span class="string">"Machine Learning"</span>]
+        
+    <span class="keyword">def</span> <span class="function">build_future</span>(self):
+        <span class="keyword">return</span> <span class="string">"🚀 Loading Success..."</span></code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>About <span class="text-primary">Me</span></h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-content" data-aos="fade-up" data-aos-delay="200">
+                <div class="about-card glass-card">
+                    <i class="fas fa-brain about-icon"></i>
+                    <p class="about-text">
+                        "I am a Data Science student passionate about Artificial Intelligence, Machine Learning, and Data Analysis. I enjoy building projects that solve real-world problems and exploring new technologies."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>My <span class="text-primary">Skills</span></h2>
+                <div class="underline"></div>
+            </div>
+            <div class="skills-grid">
+                <!-- Skill Cards -->
+                <div class="skill-card glass-card" data-aos="zoom-in" data-aos-delay="100">
+                    <i class="fab fa-python skill-icon text-primary"></i>
+                    <h3>Python</h3>
+                </div>
+                <div class="skill-card glass-card" data-aos="zoom-in" data-aos-delay="200">
+                    <i class="fas fa-robot skill-icon text-primary"></i>
+                    <h3>Machine Learning</h3>
+                </div>
+                <div class="skill-card glass-card" data-aos="zoom-in" data-aos-delay="300">
+                    <i class="fas fa-chart-bar skill-icon text-primary"></i>
+                    <h3>Data Analysis</h3>
+                </div>
+                <div class="skill-card glass-card" data-aos="zoom-in" data-aos-delay="400">
+                    <i class="fas fa-database skill-icon text-primary"></i>
+                    <h3>SQL</h3>
+                </div>
+                <div class="skill-card glass-card" data-aos="zoom-in" data-aos-delay="500">
+                    <i class="fas fa-file-excel skill-icon text-primary"></i>
+                    <h3>Excel</h3>
+                </div>
+                <div class="skill-card glass-card" data-aos="zoom-in" data-aos-delay="600">
+                    <i class="fab fa-git-alt skill-icon text-primary"></i>
+                    <h3>Git & GitHub</h3>
+                </div>
+                <div class="skill-card glass-card" data-aos="zoom-in" data-aos-delay="700">
+                    <i class="fas fa-comment-dots skill-icon text-primary"></i>
+                    <h3>Prompt Eng.</h3>
+                </div>
+                <div class="skill-card glass-card" data-aos="zoom-in" data-aos-delay="800">
+                    <i class="fas fa-microchip skill-icon text-primary"></i>
+                    <h3>AI Tools</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Featured <span class="text-primary">Projects</span></h2>
+                <div class="underline"></div>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-content">
+                        <h3>Smart School Monitoring System</h3>
+                        <p>An intelligent system designed to monitor and manage school operations utilizing data science and AI algorithms for predictive insights and reporting.</p>
+                        <div class="project-tags">
+                            <span>Python</span><span>Data Analysis</span><span>AI</span>
+                        </div>
+                        <a href="https://github.com/alicharolia7869" target="_blank" class="btn btn-outline btn-sm">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-content">
+                        <h3>QR Fraud Detection Scanner</h3>
+                        <p>A machine learning-powered security tool that scans, analyzes, and predicts malicious QR codes before users are compromised.</p>
+                        <div class="project-tags">
+                            <span>Machine Learning</span><span>Python</span><span>Security</span>
+                        </div>
+                        <a href="https://github.com/alicharolia7869" target="_blank" class="btn btn-outline btn-sm">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-content">
+                        <h3>Stock Market Prediction Model</h3>
+                        <p>A time-series forecasting model utilizing advanced AI and ML techniques to analyze historical stock data and predict future market trends.</p>
+                        <div class="project-tags">
+                            <span>TensorFlow</span><span>Data Science</span><span>Finance</span>
+                        </div>
+                        <a href="https://github.com/alicharolia7869" target="_blank" class="btn btn-outline btn-sm">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+                <!-- Project 4 (Bonus) -->
+                <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="project-content">
+                        <h3>Data Visualization Dashboard</h3>
+                        <p>An interactive BI dashboard built to visualize complex datasets, identify anomalies, and uncover business-critical insights in real-time.</p>
+                        <div class="project-tags">
+                            <span>SQL</span><span>Excel</span><span>Visualization</span>
+                        </div>
+                        <a href="https://github.com/alicharolia7869" target="_blank" class="btn btn-outline btn-sm">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+                <!-- Project 5 (Bonus) -->
+                <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="project-content">
+                        <h3>Fraud Detection System</h3>
+                        <p>An end-to-end ML pipeline created to detect fraudulent financial transactions with high precision and recall on imbalanced data.</p>
+                        <div class="project-tags">
+                            <span>Scikit-Learn</span><span>Imbalanced Data</span><span>AI</span>
+                        </div>
+                        <a href="https://github.com/alicharolia7869" target="_blank" class="btn btn-outline btn-sm">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Get In <span class="text-primary">Touch</span></h2>
+                <div class="underline"></div>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info glass-card" data-aos="fade-right">
+                    <h3>Let's Connect</h3>
+                    <p>I'm currently open for opportunities, collaborations, and exciting data science projects. Let's build something amazing together!</p>
+                    
+                    <div class="contact-links">
+                        <a href="https://github.com/alicharolia7869" target="_blank" class="contact-link">
+                            <i class="fab fa-github"></i> github.com/alicharolia7869
+                        </a>
+                        <a href="https://www.linkedin.com/in/alicharolia78690" target="_blank" class="contact-link">
+                            <i class="fab fa-linkedin"></i> linkedin.com/in/alicharolia78690
+                        </a>
+                        <a href="mailto:contact@example.com" class="contact-link">
+                            <i class="fas fa-envelope"></i> Send an Email
+                        </a>
+                    </div>
+                </div>
+                
+                <form class="contact-form glass-card" data-aos="fade-left">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" required placeholder="Hello, I would like to discuss a project..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn">
+                        <span>Send Message</span> <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Ali Charolia | Data Science Portfolio</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
